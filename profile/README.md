@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Madara273-Lab/.github/main/assets/banner.png" alt="Madara273-Lab" width="100%">
+  <img src="https://raw.githubusercontent.com/Madara-273-LAB/.github/main/assets/banner.png" alt="Madara-273-LAB" width="100%">
 </p>
 
 # Matrixx Alternative
@@ -15,4 +15,4 @@ Licensing varies by component. For the applicable terms, see each component’s 
 - The Matrixx vendor configuration uses the **Apache License 2.0**. [vendor_matrixx LICENSE](https://github.com/ProjectMatrixx/vendor_matrixx/blob/16.2/LICENSE)
 - OmniJaws includes the **GNU General Public License v3.0**. [OmniJaws COPYING](https://github.com/ProjectMatrixx/packages_services_OmniJaws/blob/16.2/COPYING)
 
-[All repositories](https://github.com/orgs/Madara273-Lab/repositories)
+[All repositories](https://github.com/orgs/Madara-273-LAB/repositories)
